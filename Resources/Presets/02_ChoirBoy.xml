@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PRESET name="02_ChoirBoy">
+  <PARAMETER id="FORMANT_SHIFT" value="12"/>
+  <PARAMETER id="MIX" value="8"/>
+  <PARAMETER id="SMOOTH" value="7"/>
+  <PARAMETER id="BASS" value="0.5"/>
+  <PARAMETER id="MED" value="1"/>
+  <PARAMETER id="HIGH" value="1.5"/>
+  <PARAMETER id="GAIN" value="1"/>
+</PRESET>

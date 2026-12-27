@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PRESET name="04_HighFemale">
+  <PARAMETER id="FORMANT_SHIFT" value="7"/>
+  <PARAMETER id="MIX" value="8.5"/>
+  <PARAMETER id="SMOOTH" value="6.5"/>
+  <PARAMETER id="BASS" value="-0.5"/>
+  <PARAMETER id="MED" value="1.5"/>
+  <PARAMETER id="HIGH" value="2"/>
+  <PARAMETER id="GAIN" value="0"/>
+</PRESET>

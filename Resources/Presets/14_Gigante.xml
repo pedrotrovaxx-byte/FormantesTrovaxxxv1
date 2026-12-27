@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PRESET name="14_Gigante">
+  <PARAMETER id="FORMANT_SHIFT" value="-24"/>
+  <PARAMETER id="MIX" value="10"/>
+  <PARAMETER id="SMOOTH" value="6"/>
+  <PARAMETER id="BASS" value="3"/>
+  <PARAMETER id="MED" value="1.5"/>
+  <PARAMETER id="HIGH" value="-1.5"/>
+  <PARAMETER id="GAIN" value="2"/>
+</PRESET>

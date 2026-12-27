@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PRESET name="17_Vintage">
+  <PARAMETER id="FORMANT_SHIFT" value="-5"/>
+  <PARAMETER id="MIX" value="7.5"/>
+  <PARAMETER id="SMOOTH" value="7"/>
+  <PARAMETER id="BASS" value="1.5"/>
+  <PARAMETER id="MED" value="1"/>
+  <PARAMETER id="HIGH" value="-1.5"/>
+  <PARAMETER id="GAIN" value="1"/>
+</PRESET>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PRESET name="06_Alien">
+  <PARAMETER id="FORMANT_SHIFT" value="18"/>
+  <PARAMETER id="MIX" value="9.5"/>
+  <PARAMETER id="SMOOTH" value="3"/>
+  <PARAMETER id="BASS" value="-1"/>
+  <PARAMETER id="MED" value="2.5"/>
+  <PARAMETER id="HIGH" value="3"/>
+  <PARAMETER id="GAIN" value="1.5"/>
+</PRESET>

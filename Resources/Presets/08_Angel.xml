@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PRESET name="08_Angel">
+  <PARAMETER id="FORMANT_SHIFT" value="15"/>
+  <PARAMETER id="MIX" value="7"/>
+  <PARAMETER id="SMOOTH" value="8"/>
+  <PARAMETER id="BASS" value="0"/>
+  <PARAMETER id="MED" value="1.5"/>
+  <PARAMETER id="HIGH" value="2.5"/>
+  <PARAMETER id="GAIN" value="0.5"/>
+</PRESET>

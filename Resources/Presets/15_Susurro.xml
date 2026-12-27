@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PRESET name="15_Susurro">
+  <PARAMETER id="FORMANT_SHIFT" value="4"/>
+  <PARAMETER id="MIX" value="6"/>
+  <PARAMETER id="SMOOTH" value="8"/>
+  <PARAMETER id="BASS" value="-1"/>
+  <PARAMETER id="MED" value="0.5"/>
+  <PARAMETER id="HIGH" value="2"/>
+  <PARAMETER id="GAIN" value="3"/>
+</PRESET>

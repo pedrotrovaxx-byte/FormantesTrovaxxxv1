@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PRESET name="09_Radio">
+  <PARAMETER id="FORMANT_SHIFT" value="2"/>
+  <PARAMETER id="MIX" value="8"/>
+  <PARAMETER id="SMOOTH" value="5"/>
+  <PARAMETER id="BASS" value="-2"/>
+  <PARAMETER id="MED" value="3"/>
+  <PARAMETER id="HIGH" value="-1"/>
+  <PARAMETER id="GAIN" value="1"/>
+</PRESET>

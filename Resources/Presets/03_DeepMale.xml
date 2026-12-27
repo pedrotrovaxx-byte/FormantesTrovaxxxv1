@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PRESET name="03_DeepMale">
+  <PARAMETER id="FORMANT_SHIFT" value="-12"/>
+  <PARAMETER id="MIX" value="9"/>
+  <PARAMETER id="SMOOTH" value="6"/>
+  <PARAMETER id="BASS" value="2"/>
+  <PARAMETER id="MED" value="0.5"/>
+  <PARAMETER id="HIGH" value="-1"/>
+  <PARAMETER id="GAIN" value="0.5"/>
+</PRESET>

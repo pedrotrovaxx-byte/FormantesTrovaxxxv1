@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PRESET name="19_Experimental">
+  <PARAMETER id="FORMANT_SHIFT" value="10"/>
+  <PARAMETER id="MIX" value="10"/>
+  <PARAMETER id="SMOOTH" value="1"/>
+  <PARAMETER id="BASS" value="2.5"/>
+  <PARAMETER id="MED" value="-2"/>
+  <PARAMETER id="HIGH" value="3"/>
+  <PARAMETER id="GAIN" value="2"/>
+</PRESET>

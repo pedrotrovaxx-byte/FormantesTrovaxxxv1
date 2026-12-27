@@ -1,0 +1,27 @@
+name: VST3 Windows Build
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Clonar JUCE 7
+        run: git clone --depth 1 --branch 7.0.12 https://github.com/juce-framework/JUCE.git JUCE
+
+      - name: Configurar CMake
+        run: cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
+
+      - name: Compilar plugin
+        run: cmake --build build --config Release
+
+      - name: Subir artefacto VST3
+        uses: actions/upload-artifact@v4
+        with:
+          name: FormantesTrovaxxx-VST3-Windows
+          path: build/FormantesTrovaxxx_artefacts/Release/VST3/
